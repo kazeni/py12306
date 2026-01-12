@@ -83,6 +83,19 @@ class Config:
     EMAIL_SERVER_USER = ''
     EMAIL_SERVER_PASSWORD = ''
 
+    # Active Directory配置
+    AD_ENABLED = 0
+    AD_SERVER = ''
+    AD_DOMAIN = ''
+    AD_BASE_DN = ''
+    AD_USERNAME = ''
+    AD_PASSWORD = ''
+    AD_USER_OU = 'CN=Users'
+    AD_GROUP_OU = 'CN=Groups'
+    AD_SYNC_INTERVAL = 3600
+    AD_ADMIN_GROUP = ''
+    AD_USER_GROUP = ''
+
     WEB_ENABLE = 0
     WEB_USER = {}
     WEB_PORT = 8080

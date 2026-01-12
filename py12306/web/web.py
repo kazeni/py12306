@@ -33,11 +33,15 @@ class Web:
         from py12306.web.handler.app import app
         from py12306.web.handler.query import query
         from py12306.web.handler.log import log
+        from py12306.web.handler.ad_users import ad_users
+        from py12306.web.handler.ad_groups import ad_groups
         self.session.register_blueprint(user)
         self.session.register_blueprint(stat)
         self.session.register_blueprint(app)
         self.session.register_blueprint(query)
         self.session.register_blueprint(log)
+        self.session.register_blueprint(ad_users)
+        self.session.register_blueprint(ad_groups)
 
     @classmethod
     def run(cls):
